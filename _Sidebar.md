@@ -3,4 +3,4 @@
 ## Rules
 
 ## Study link
-[Socket.io](https://socket.io/docs/)
+* [Socket.io](https://socket.io/docs/)
