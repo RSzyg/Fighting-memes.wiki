@@ -1,7 +1,20 @@
-## Contents
-
-## Rules
-* [eslint-standard](https://standardjs.com/rules-zhcn.html#javascript-standard-style)
-
-## Study link
-* [Socket.io](https://socket.io/docs/)
+## 目录
+1. [概览](#1)
+   1. [项目介绍](#1.1)
+   2. [完成时间](#1.2)
+2. [模式介绍](#2)
+   1. [基础打斗模式](#2.1)
+      * 本机1v1模式
+      * 联机大乱斗模式
+      * 联机组队模式
+      * 人机模式
+   2. [斗图模式](#2.2)
+      * 联机1v1模式
+      * 联机组队模式
+      * 人机模式
+3. [开发进度安排](#3)
+4. [其他](#4)
+   1. [代码规范](#4.1)
+      * [eslint-standard](https://standardjs.com/rules-zhcn.html#javascript-standard-style)
+   2. [学习链接](#4.2)
+      * [Socket.io](https://socket.io/docs/)
