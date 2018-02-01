@@ -39,9 +39,23 @@
 <h3 id="4">其他</h3>
 <h4 id="4.1">代码规范</h4>
 
-* [eslint-standard](https://standardjs.com/rules-zhcn.html#javascript-standard-style)
+* [ts-lint](https://palantir.github.io/tslint/rules/)
 
 <h4 id="4.2">学习链接</h4>
 
 * [Socket.io](https://socket.io/docs/)
 * [TypeScript](https://www.tslang.cn/docs/home.html)
+
+<h3 id="5">项目说明</h3>
+<h4 id="5.1">安装</h4>
+
+* npm install
+* npm run build 编译
+* npm run watch 编译热更新
+
+<h4 id="5.2">结构</h4>
+
+* src/ 所有.ts文件放于此(main.ts为入口文件)
+* dist/ 编译后的bundle.js在此文件（该文件夹在编译后会出现）
+* resource/ 图片等资源文件放于此
+* index.html display
