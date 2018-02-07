@@ -48,7 +48,7 @@
 * [TypeScript](https://www.tslang.cn/docs/home.html)
 
 <h3 id="5">项目说明</h3>
-<h4 id="5.1">安装</h4>
+<h4 id="5.1">安装及使用</h4>
 
 * npm install
 * npm run build 编译
