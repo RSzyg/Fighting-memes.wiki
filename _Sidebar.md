@@ -16,6 +16,7 @@
       * [ts-lint](https://palantir.github.io/tslint/rules/)
    2. [学习链接](#4.2)
       * [Socket.io](https://socket.io/docs/)
+      * [Express](http://www.expressjs.com.cn/4x/api.html)
       * [TypeScript](https://www.tslang.cn/docs/home.html)
 5. [项目说明](#5)
    1. [安装](#5.1)
