@@ -44,6 +44,7 @@
 <h4 id="4.2">学习链接</h4>
 
 * [Socket.io](https://socket.io/docs/)
+* [Express](http://www.expressjs.com.cn/4x/api.html)
 * [TypeScript](https://www.tslang.cn/docs/home.html)
 
 <h3 id="5">项目说明</h3>
